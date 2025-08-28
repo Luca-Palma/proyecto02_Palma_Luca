@@ -1,0 +1,35 @@
+.contenedor{
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    height: 100vh;
+    border: 1px red solid;
+}
+.seccion-formulario{
+    display: grid;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    border: 1px blue solid;
+}
+.formulario{
+    text-align: left;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border: 1px green solid;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+button{
+    display: block;
+    width: 150px;
+    cursor: pointer;
+    margin: auto;
+}
+label {
+    display: block;
+    margin-top: 10px;
+}
